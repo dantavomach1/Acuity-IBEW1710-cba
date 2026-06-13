@@ -1,4 +1,4 @@
-﻿Page References: PAGE 19, PAGE 20
+<!-- Page 19 -->
 
 ARTICLE XVII
 
@@ -14,13 +14,12 @@ Section 3. When an employee suffers an occupational injury requiring medical att
 
 Section 4. Employees injured while on duty shall receive continuous seniority credit while on an industrial leave of absence on the following basis:
 
-â€¢ Employees with up to ten (10) years of service - 12 months of Industrial Leave.
+- Employees with up to ten (10) years of service - 12 months of Industrial Leave.
 
-â€¢ Employees with ten (10) or more years of service - 24 months of Industrial Leave.
+- Employees with ten (10) or more years of service - 24 months of Industrial Leave.
 
 Should employees be unable to return to work at the expiration of their leave, employment will terminate.
 
-Section 5. The Company may accommodate an employee who is restricted in the work they can perform as the result of a doctor's request that they cannot perform their regular job due to industrial injury or illness. This provision in no way requires the Company to â€œmakeâ€ work for restricted duty employees.
+Section 5. The Company may accommodate an employee who is restricted in the work they can perform as the result of a doctor's request that they cannot perform their regular job due to industrial injury or illness. This provision in no way requires the Company to "make" work for restricted duty employees.
 
--19- PAGE 20
-
+<!-- Page 20 -->

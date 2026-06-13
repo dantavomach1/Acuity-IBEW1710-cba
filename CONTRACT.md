@@ -1,4 +1,4 @@
-﻿INDEX BY ARTICLE NUMBER
+INDEX BY ARTICLE NUMBER
 
 Article        Subject                                                Page
 
@@ -100,9 +100,8 @@ XII       Union Access and Bulletin Boards......................8
 II        Union Security........................................2
 XIX       Vacations.............................................21
 
-PAGE 1
-
-THIS AGREEMENT, made and entered into this 1st day of November, 2023, by and between, ACUITY BRANDS LIGHTING, WESTERN REGIONAL DISTRIBUTION CENTER hereinafter called the â€œCompanyâ€ and LOCAL UNION 1710 of the INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS, AFL-CIO, hereinafter called the â€œUnion.â€ The Union is the sole collective bargaining Agency for all employees as specified in Article I, Section 1, now or hereinafter employed by the Company and this Agreement shall be binding upon the employee and the Company as well as its successors, lessees or assignees.
+<!-- Page 1 -->
+THIS AGREEMENT, made and entered into this 1st day of November, 2023, by and between, ACUITY BRANDS LIGHTING, WESTERN REGIONAL DISTRIBUTION CENTER hereinafter called the "Company" and LOCAL UNION 1710 of the INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS, AFL-CIO, hereinafter called the "Union." The Union is the sole collective bargaining Agency for all employees as specified in Article I, Section 1, now or hereinafter employed by the Company and this Agreement shall be binding upon the employee and the Company as well as its successors, lessees or assignees.
 
 BASIC PRINCIPLES
 
@@ -110,7 +109,7 @@ One of the basic purposes of this Agreement is to obtain through cooperation bet
 
 The Company and the Union have a common and sympathetic interest in the electrical lighting industry; therefore, a working system and harmonious relations are necessary to improve the relationship between the Company, the Union and the public. Progress in industry demands a mutuality of confidence between the Company and the Union. All will benefit by continuous peace and by adjusting any differences by rational, common-sense methods. To these ends this Agreement is made.
 
-Further, the Company and the Union recognize that changes in our mode of operating are necessary if we are to survive in the competitive industrial environment in which we are a part. To remain competitive, we must be able to make changes and adjustments on a timely basis as the market dictates. By operating as â€œpartnersâ€ in the "Acuity Brands Way", we may be confident of the Company's continued growth and success which is to our mutual interest.
+Further, the Company and the Union recognize that changes in our mode of operating are necessary if we are to survive in the competitive industrial environment in which we are a part. To remain competitive, we must be able to make changes and adjustments on a timely basis as the market dictates. By operating as "partners" in the "Acuity Brands Way", we may be confident of the Company's continued growth and success which is to our mutual interest.
 
 NOW, THEREFORE, in consideration of the mutual promises and agreements herein contained, the parties hereto agree as follows:
 
@@ -120,8 +119,7 @@ RECOGNITION
 
 Section 1. For the period of this Agreement, the Company recognizes and accepts the Union as the sole collective bargaining agency for the purpose of representing and covering wages and working conditions for shipping and receiving employees, and truck drivers, but excluding employees in the sales, office forces, and supervisors ranked as supervisor upwardly.
 
--1- PAGE 2
-
+<!-- Page 2 -->
 Section 2. Non-bargaining unit employees shall not perform nor displace any employee on the type of work covered by this Agreement, except in cases of emergencies, periods of experiment, or instruction not to exceed thirty (30) working days.
 
 ARTICLE II
@@ -140,8 +138,7 @@ Section 1. This Agreement shall take effect the 1st day of November, 2023, and s
 
 Section 2. Either party desiring to change or terminate this Agreement must notify the other in writing at least sixty (60) days prior to November 1st of any year. When notice for changes is given, the nature of the changes desired must be specified in the notice, and until a satisfactory conclusion is reached in the matter of such changes, the original provisions shall remain in full force and effect. It is agreed that within ten (10) days after receipt of such notice the parties shall begin negotiations and shall meet regularly until an agreement has been reached unless both parties mutually agree to extend the ten (10) day time frame. If no agreement is reached at the terminal date of this Agreement, either party may thereafter terminate same by ten (10) days' written notice sent by registered mail to any principal or principals hereto.
 
--2- PAGE 3
-
+<!-- Page 3 -->
 ARTICLE IV
 
 NO STRIKES OR LOCKOUTS
@@ -160,7 +157,7 @@ Section 3. No Company shall directly or indirectly, or by any subterfuge, sublet
 
 Section 4. No Company or employee represented by the Union, or their agents, shall give or accept directly or indirectly any rebate of wages. Union members found guilty of such practices shall be disciplined by the Union.
 
-Section 5. For any and all language in this Agreement which refers to â€œmutual agreementâ€, such agreement shall be memorialized in writing. These agreements shall be reached between the HR Manager or Director of Operations and an authorized Union representative.
+Section 5. For any and all language in this Agreement which refers to "mutual agreement", such agreement shall be memorialized in writing. These agreements shall be reached between the HR Manager or Director of Operations and an authorized Union representative.
 
 ARTICLE VI
 
@@ -168,8 +165,7 @@ MANAGEMENT
 
 The management of the facility and the direction and scheduling of the working forces and of the affairs of the Company, such as, but not limited to, the installation, discontinuance or modification of processes, methods or equipment, quality and quantity controls, including the right to make and enforce reasonable work rules, to hire, discipline, promote, demote, transfer and discharge for proper cause, and the right to relieve (layoff) employees from duty due to lack of work, is vested exclusively in the Company, subject only to specific limitations elsewhere in this Agreement. This
 
--3-PAGE 4
-
+<!-- Page 4 -->
 management rights clause shall survive the expiration of the Agreement and shall remain in full force and effect during any period of time in which the Parties are continuing to negotiate for a renewal agreement.
 
 ARTICLE VII
@@ -192,8 +188,7 @@ DUES CHECK OFF
 
 Section 1. In compliance with the National Labor Relations Act, as amended, the Company will deduct from each employee's first pay in each month standard monthly dues as prescribed by the Financial Secretary of the Union, and forward to the Union not later than the fifteenth (15) day of the month, provided that said assignment is irrevocable only for a period of one (1) year, or to the termination date of the existing bargaining Agreement between the Company and the Union, whichever occurs sooner.
 
--4- PAGE 5
-
+<!-- Page 5 -->
 In the event a deduction is not made on one or more consecutive regular payroll dates, due to lack of earnings or insufficient earnings by the employee, then on the next regular payroll deduction date that the employee has sufficient earnings, one double deduction shall be made.
 
 Section 2. Individually signed authorizations for dues deductions shall be furnished to the Company by each employee so authorizing same.
@@ -206,23 +201,22 @@ HEALTH BENEFITS
 
 Section 1. The Company agrees to provide health and welfare benefits to each employee and their eligible dependents, as specified below, for the duration of this Agreement, as follows:
 
-â€¢ Short Term Disability â€“ Fifty percent (50%) of base weekly rate (hourly rate times (x) forty (40) hours) up to a maximum of three hundred dollars ($300.00) per week for up to thirteen (13) weeks.
+- Short Term Disability - Fifty percent (50%) of base weekly rate (hourly rate times (x) forty (40) hours) up to a maximum of three hundred dollars ($300.00) per week for up to thirteen (13) weeks.
 
-â€¢ Long Term Disability â€“ Employees are eligible to participate in a Long Term Disability (LTD) Plan that provides forty percent (40%) or sixty percent (60%) of the employee's base rate subject to the terms of the policy. This is a fully employee paid benefit plan.
+- Long Term Disability - Employees are eligible to participate in a Long Term Disability (LTD) Plan that provides forty percent (40%) or sixty percent (60%) of the employee's base rate subject to the terms of the policy. This is a fully employee paid benefit plan.
 
-â€¢ Healthcare Options â€“ All hourly bargaining unit employees will be covered by the same medical insurance plan(s) as salaried employees. The employee paid costs of the plan(s) and the level of benefits provided will be the same as the salaried employees and may be changed during the term of the Agreement; provided however, they will never provide lesser benefits or greater costs than those paid by the salaried employees.
+- Healthcare Options - All hourly bargaining unit employees will be covered by the same medical insurance plan(s) as salaried employees. The employee paid costs of the plan(s) and the level of benefits provided will be the same as the salaried employees and may be changed during the term of the Agreement; provided however, they will never provide lesser benefits or greater costs than those paid by the salaried employees.
 
-Hourly bargaining unit employees will also be offered the option of Kaiser Permanente Medical Plan. Increases to the Kaiser Plan are effective every September 1st and are based on the increased premium from Kaiser. The increases to premiums on that date shall be shared between the Company and the employee on a fifty percent (50%) â€“ fifty percent (50%) basis. Should the cost increase exceed sixteen percent (16%) of the prior plan year's premium cost, the Company will pay all cost increases in excess of sixteen percent (16%) of the prior year's premium cost. Provided however, that the Company will never
+Hourly bargaining unit employees will also be offered the option of Kaiser Permanente Medical Plan. Increases to the Kaiser Plan are effective every September 1st and are based on the increased premium from Kaiser. The increases to premiums on that date shall be shared between the Company and the employee on a fifty percent (50%) - fifty percent (50%) basis. Should the cost increase exceed sixteen percent (16%) of the prior plan year's premium cost, the Company will pay all cost increases in excess of sixteen percent (16%) of the prior year's premium cost. Provided however, that the Company will never
 
--5- PAGE 6
-
+<!-- Page 6 -->
 pay more than Company paid portion of the self-insured Health Care Plans offered as measured by the COBRA cost of those plans less administrative fees.
 
-â€¢ Voluntary Dental and Vision Plans â€“ Bargaining unit employees may voluntarily elect to participate in Company provided Dental and Vision Plans under the terms and conditions of the plans and at the employee costs available to all employees. These are fully employee paid benefit plans.
+- Voluntary Dental and Vision Plans - Bargaining unit employees may voluntarily elect to participate in Company provided Dental and Vision Plans under the terms and conditions of the plans and at the employee costs available to all employees. These are fully employee paid benefit plans.
 
-â€¢ Employee Basic Life Insurance â€“ The employee is eligible for Life Insurance coverage in an amount equal to the employee's base annual rate (hourly rate times (x) forty (40) times (x) fifty-two (52)).
+- Employee Basic Life Insurance - The employee is eligible for Life Insurance coverage in an amount equal to the employee's base annual rate (hourly rate times (x) forty (40) times (x) fifty-two (52)).
 
-â€¢ Supplemental and Dependent Life Insurance â€“ Bargaining unit employees may voluntarily elect to receive Life Insurance benefits for themselves and covered dependents in addition to those provided by the Company. This is a fully employee paid benefit. Terms and conditions are subject to change for all employees.
+- Supplemental and Dependent Life Insurance - Bargaining unit employees may voluntarily elect to receive Life Insurance benefits for themselves and covered dependents in addition to those provided by the Company. This is a fully employee paid benefit. Terms and conditions are subject to change for all employees.
 
 Section 2. Employees on layoff are responsible for paying their medical insurance contributions in order to maintain coverage for three (3) months following the month of layoff. Thereafter, the employee may continue medical coverage by paying the applicable COBRA rate (for Kaiser Plan, the premium plus administrative fee). The employee may continue dental and vision insurance by continuing to pay the premiums.
 
@@ -240,8 +234,7 @@ GRIEVANCE PROCEDURE
 
 Section 1. All disputes which arise as to the meaning, application, or interpretation of this Agreement shall be adjusted in the following manner:
 
--6- PAGE 7
-
+<!-- Page 7 -->
 Step 1. Between the employee and the Supervisor of his department. Area Steward will be present, at the request of the employee.
 
 With respect to Step 1, grievances shall be reported to the Supervisor within five (5) calendar days from the date of occurrence and shall be answered within five (5) calendar days.
@@ -264,8 +257,7 @@ Section 4. In the event the Company or the Union believes it has been aggrieved 
 
 Section 5. Subject to the provisions of this Agreement, through the representation of the Union, an aggrieved employee shall have the right to a hearing on any differences
 
--7- PAGE 8
-
+<!-- Page 8 -->
 of opinion as to the competency of an employee selected to fill a new position, vacancy, promotion, or demotion, discipline administered, layoffs, discharge, or alleged discrimination. Such hearings shall follow the established grievance procedure.
 
 Section 6. Under no circumstances shall the Company dismiss or otherwise discriminate against an employee for making a complaint or giving evidence with respect to an alleged violation of any provisions of this Agreement.
@@ -286,8 +278,7 @@ UNION ACCESS AND BULLETIN BOARDS
 
 Section 1. Union Access: A representative of the Union or Steward shall be allowed access to any shop or job at any reasonable time where persons are employed under the terms of this Agreement. In the case that the representative or Steward is an employee of the Company, the representative or Steward must obtain permission from their Supervisor prior to leaving their work area. Such authorization shall not be unreasonably denied.
 
--8- PAGE 9
-
+<!-- Page 9 -->
 Section 2. Bulletin Boards: At least one (1) bulletin board shall be maintained for the posting of rules and regulations of the Union, as well as for notices of interest to employees represented by the Union. A copy of such notices signed by an authorized representative of the Union shall be presented to the Company for their information and approval before posting.
 
 ARTICLE XIII
@@ -319,8 +310,7 @@ See Article XVI, Shifts, Section 5. Continuous Operations.
 
 Section 3. Work performed in excess of eight (8) hours per day shall be paid at the rate of time and one half (1 1/2) for the first four (4) hours and two (2) times the regular
 
--9- PAGE 10
-
+<!-- Page 10 -->
 rate thereafter. The first eight (8) hours worked on Saturday shall be paid at a rate of time and one half (1 1/2) and two (2) times the regular rate for hours worked thereafter. Where it is necessary to work on Sunday, employees will be paid for all hours worked on Sunday at two (2) times the regular rate. However, an employee who is absent during the regularly scheduled work week, Monday through Friday, may be scheduled to work on Saturday and paid at the pay rate applicable Monday through Friday, unless the absence was excused by Management or pursuant to the Agreement.
 
 If the Company (or employees) wish to change the starting and stopping time of the employees' normal eight (8) hour shift (exclusive of scheduled overtime prior to the beginning and/or the end of the employees normal shift) so that the employees are only scheduled for eight (8) hours work, such change will be implemented with a sixty percent (60%) majority vote of the employees whose hours would change upon mutual agreement. A signed memorandum of agreement between the Company and the Union shall be required to implement the change and shall include the results and date of the vote, starting and stopping time of shift, the duration of the change and the effective date. The Company reserves the right to deny any request, regardless of a vote, to change the starting and/or stopping time of employees. The Union will be notified and the results will be posted at the time clock.
@@ -333,17 +323,16 @@ NOTE: The following are examples only and consequently would apply to all establ
 
 Example #1 - Shift Change Before Normal Shift
 
-8-hour normal shift:      6:00 a.m. â€“ 2:30 p.m.
-8-hour shift change:      5:00 a.m. â€“ 1:30 p.m.
+8-hour normal shift:      6:00 a.m. - 2:30 p.m.
+8-hour shift change:      5:00 a.m. - 1:30 p.m.
 
 In this example the employee would be paid two (2) times the regular rate from 5:00 a.m. to the normal start time of 6:00 a.m. unless the change was mutually agreed to by the Union and the Company.
 
--10- PAGE 11
+<!-- Page 11 -->
+Example #2 - Shift Change After Normal Shift
 
-Example #2 â€“ Shift Change After Normal Shift
-
-8-hour normal shift:      6:00 a.m. â€“ 2:30 p.m.
-8-hour shift change:      7:00 a.m. â€“ 3:30 p.m.
+8-hour normal shift:      6:00 a.m. - 2:30 p.m.
+8-hour shift change:      7:00 a.m. - 3:30 p.m.
 
 In this example #2 above the employee would be paid two (2) times the regular rate from 2:30 p.m. to the normal end time of 3:30 p.m. unless the change was mutually agreed to by the Union and the Company.
 
@@ -355,25 +344,24 @@ NOTE: The following is an example only and consequently would apply to all estab
 
 Example #3 - Scheduled Overtime
 
-8-hour normal shift:      6:00 a.m. â€“ 2:30 p.m.
+8-hour normal shift:      6:00 a.m. - 2:30 p.m.
 
-Scheduled Overtime:       5:00 a.m. â€“ 2:30 p.m.
+Scheduled Overtime:       5:00 a.m. - 2:30 p.m.
                           or
-                          6:00 a.m. â€“ 3:30 p.m.
+                          6:00 a.m. - 3:30 p.m.
 
-In this example #3 above overtime is scheduled prior to the beginning of shift (5:00 a.m. â€“ 2:30 p.m.) or at the end of shift (6:00 a.m. â€“ 3:30 p.m.). In such cases one and one-half (1Â½) times will be paid for those hours worked in excess of eight (8) hours because the employee's normal eight (8) hours shift remains the same, with only hours added to the regular shift of 6:00 a.m. â€“ 2:30 p.m.
+In this example #3 above overtime is scheduled prior to the beginning of shift (5:00 a.m. - 2:30 p.m.) or at the end of shift (6:00 a.m. - 3:30 p.m.). In such cases one and one-half (1 1/2) times will be paid for those hours worked in excess of eight (8) hours because the employee's normal eight (8) hours shift remains the same, with only hours added to the regular shift of 6:00 a.m. - 2:30 p.m.
 
 Cancelled Overtime: When weekend overtime, either mandatory or voluntary, is scheduled and later cancelled, the Company will notify the impacted associates of the cancellation within the first four (4) hours of the impacted shift on Friday. Failure to notify by this deadline will result in the cancelled overtime day(s) counting as one (1) of the three (3) consecutive Saturdays or two (2) consecutive Sundays noted above. This provision shall not apply when the cancellation is due to circumstances beyond the Company's control (accident, flood, power outage, natural disaster, or other events unrelated to normal business operations).
 
 Section 6. The Company has the right to require employees to work overtime as may be necessary to meet operational requirements. Employees who are required to work overtime will be notified by a posting as follows and shall remain posted until the beginning of the scheduled overtime:
 
-â€¢ Daily Overtime â€“ Eight (8) hour Shifts â€“ Not later than the end of the employee's previous scheduled shift (including Overtime).
+- Daily Overtime - Eight (8) hour Shifts - Not later than the end of the employee's previous scheduled shift (including Overtime).
 
--11- PAGE 12
+<!-- Page 12 -->
+- Daily Overtime - Continuous Operations Shifts - Not later than one-half way into the employee's previous scheduled shift.
 
-â€¢ Daily Overtime â€“ Continuous Operations Shifts â€“ Not later than one-half way into the employee's previous scheduled shift.
-
-â€¢ Weekend Overtime â€“ Eight (8) hour Shifts â€“ Within the first four (4) hours of the start of the employee's previous scheduled shift.
+- Weekend Overtime - Eight (8) hour Shifts - Within the first four (4) hours of the start of the employee's previous scheduled shift.
 
 Employees are required to sign the voluntary overtime posting while working their scheduled shift to be eligible to work the overtime. Once an employee signs the posting, they cannot remove their name from the posting.
 
@@ -389,8 +377,7 @@ Excused Mandatory Overtime: Employees scheduled to work mandatory overtime shall
 
 Opt-Out Overtime: The company shall allow employees to request an opt out of Saturday or Sunday overtime two (2) times per calendar year. The Company's approval will not exceed the first (1st) ten percent (10%) of the number of employees scheduled per classification per shift who request to opt out. Each day shall count as one (1) of the employee's two (2) opportunities to opt out. Once an opt out is approved the
 
--12- PAGE 13
-
+<!-- Page 13 -->
 employee may not revoke it. If mandatory overtime is cancelled by the Company, the opt out is not considered to be used. Opt-outs will be awarded on a first come first serve basis and may be entered no sooner than the Monday of the work week in which the overtime is scheduled. For opt-outs entered the same day, seniority shall be the controlling factor.
 
 Section 7. Distribution Center Overtime: Available overtime work shall be offered on a voluntary basis and awarded by seniority per classification per shift from the highest to the lowest provided the employee has the skills and ability to perform the work. If there are not enough volunteers to cover the overtime, the remaining overtime shall be mandatory and assigned to the employee in the classification by seniority from lowest to highest, provided the employee has skill and ability to perform the available work in all instances.
@@ -401,8 +388,7 @@ Section 8. Employees shall be paid weekly on Friday of each week. All employees 
 
 Section 9. Rest Periods: There shall be two (2) ten (10) minute rest periods during each shift. When employees are scheduled to work ten (10) hours, a ten (10) minute rest period shall be given at the end of their regular shift. It is agreed that the employees shall not leave the premises during rest periods. In the event any employee exceeds the ten (10) minutes as set forth herein on any rest period, said employee shall be subject to disciplinary action. In accordance with the California Industrial Welfare Commission Wage Orders, one (1) minute will be added at the beginning of each rest period and one (1) minute will be added at the end of each rest period. For all Distribution Center and UPS employees, two (2) minutes will be added at the beginning of each rest period and one (1) minute will be added at the end of each rest period.
 
--13- PAGE 14
-
+<!-- Page 14 -->
 ARTICLE XIV
 
 HOLIDAYS
@@ -432,8 +418,7 @@ Section 4. When one of the above-mentioned holidays falls on the Saturday, it sh
 
 (b) Should the Company recognize the above-mentioned Friday as the holiday, the employees shall work four (4) days and be paid for five (5) days.
 
--14- PAGE 15
-
+<!-- Page 15 -->
 (c) Employees working on the Continuous Operations shall observe the holidays on the actual day of the holiday regardless of their work schedule.
 
 (d) For employees working on 3rd shift, holidays that fall on Monday shall be recognized on Sunday night and Tuesday on Monday night, etc.
@@ -450,14 +435,13 @@ When the Christmas Eve and Christmas Day falls on a Sunday and Monday it shall b
 
 When the New Year's Eve and New Year's Day falls on a Sunday and Monday it shall be recognized on the Monday and Tuesday immediately following the holiday and no mandatory overtime shall be scheduled on the actual day of the holidays (Sunday and Monday).
 
-Section 6. No work shall be performed on Labor Day, except to protect life and property. Work performed on New Year's Eve, New Year's Day, President's Day, Good Friday, Memorial Day, Fourth of July, Labor Day, Thanksgiving Day, the Friday after Thanksgiving, Christmas Eve and Christmas Day, shall be paid for at the rate of two and one-half (2Â½) times the employee's regular rate in lieu of holiday pay.
+Section 6. No work shall be performed on Labor Day, except to protect life and property. Work performed on New Year's Eve, New Year's Day, President's Day, Good Friday, Memorial Day, Fourth of July, Labor Day, Thanksgiving Day, the Friday after Thanksgiving, Christmas Eve and Christmas Day, shall be paid for at the rate of two and one-half (2 1/2) times the employee's regular rate in lieu of holiday pay.
 
 Section 7. Shift premiums will be applied to holiday pay.
 
 Section 8. An employee shall take their birthday holiday on any date of the week in which it occurs. An employee has an obligation to notify their supervisor and/or the
 
--15- PAGE 16
-
+<!-- Page 16 -->
 Human Resources Department at least two (2) weeks prior to the birthday holiday. An employee shall have option to take their birthday off or work and receive the holiday pay at their straight hourly rate of pay. During Physical Inventory, employee birthday holidays will be limited to two (2) employees per day.
 
 ARTICLE XV
@@ -484,8 +468,7 @@ Section 1. Shift work will not be permitted unless regular shifts are establishe
 
 (c) Employees working on the third (graveyard) shift shall be paid a fifty cent ($.50) per hour shift premium for all hours worked on the third (graveyard) shift.
 
--16- PAGE 17
-
+<!-- Page 17 -->
 (d) Employees working on the mid-shift shall receive a forty cent ($.40) per hour shift premium for all hours worked.
 
 Section 2. Each shift shall have at least two (2) employees.
@@ -502,16 +485,15 @@ Week      Sun  Mon  Tues  Wed  Thu  Fri  Sat
 1         A    B    B     A    A    B    B
 2         B    A    A     B    B    A    A
 
-(b) Employees working on the continuous operation shall be paid time and one-half (1Â½) their hourly rate for all hours worked over forty (40) during the pay period, time and one-half (1Â½) on the sixth (6th) day worked during the pay period and two (2) times for all hours worked on the seventh (7th) day worked during the pay period.
+(b) Employees working on the continuous operation shall be paid time and one-half (1 1/2) their hourly rate for all hours worked over forty (40) during the pay period, time and one-half (1 1/2) on the sixth (6th) day worked during the pay period and two (2) times for all hours worked on the seventh (7th) day worked during the pay period.
 
 (c) Employees working on the continuous operation shifts only shall receive three (3) paid ten minute breaks and one (1) thirty (30) minute paid lunch period per shift.
 
-(d) Holidays shall be taken on the actual day if scheduled to work. Employees whose scheduled work day falls on a holiday who are not required to work shall receive twelve (12) hours of holiday pay (which shall count as time worked for overtime purposes). If an employee works on a holiday when they were scheduled to work, they shall be paid two and a half (2Â½) times their regular rate for all hours worked in lieu of Holiday pay. (Qualifications for holiday eligibility shall be in accordance with this Agreement.)
+(d) Holidays shall be taken on the actual day if scheduled to work. Employees whose scheduled work day falls on a holiday who are not required to work shall receive twelve (12) hours of holiday pay (which shall count as time worked for overtime purposes). If an employee works on a holiday when they were scheduled to work, they shall be paid two and a half (2 1/2) times their regular rate for all hours worked in lieu of Holiday pay. (Qualifications for holiday eligibility shall be in accordance with this Agreement.)
 
-(e) Employees who are not scheduled to work on a holiday will receive eight (8) hours of pay for the holiday (which shall not count as time worked for overtime purposes). If an employee works on a holiday when they were not scheduled to work, they shall be paid two and a half (2Â½) times their regular rate for all hours worked in lieu of Holiday pay.
+(e) Employees who are not scheduled to work on a holiday will receive eight (8) hours of pay for the holiday (which shall not count as time worked for overtime purposes). If an employee works on a holiday when they were not scheduled to work, they shall be paid two and a half (2 1/2) times their regular rate for all hours worked in lieu of Holiday pay.
 
--17- PAGE 18
-
+<!-- Page 18 -->
 (f) A vacation week for employees working on the continuous operation shall consist of a scheduled pay period and shall be counted as and paid for at forty (40) hours against the employee's total vacation entitlement.
 
 (g) Day-at-a-time vacation for employees working on the continuous operation shall be any day(s) of vacation taken within a work week during which an employee works a scheduled work day. If the employee has a balance of four (4) or eight (8) hours of vacation they shall be allowed to utilize the days as a four (4) hour or eight (8) hour vacation day with no penalty (i.e. bank hours or sick pay).
@@ -526,8 +508,7 @@ Week      Sun  Mon  Tues  Wed  Thu  Fri  Sat
 
 (l) Employees working on the continuous operation shall not be required to work mandatory overtime immediately prior to and immediately following a scheduled vacation day.
 
--18- PAGE 19
-
+<!-- Page 19 -->
 ARTICLE XVII
 
 INDUSTRIAL INJURY OR ILLNESS
@@ -542,16 +523,15 @@ Section 3. When an employee suffers an occupational injury requiring medical att
 
 Section 4. Employees injured while on duty shall receive continuous seniority credit while on an industrial leave of absence on the following basis:
 
-â€¢ Employees with up to ten (10) years of service - 12 months of Industrial Leave.
+- Employees with up to ten (10) years of service - 12 months of Industrial Leave.
 
-â€¢ Employees with ten (10) or more years of service - 24 months of Industrial Leave.
+- Employees with ten (10) or more years of service - 24 months of Industrial Leave.
 
 Should employees be unable to return to work at the expiration of their leave, employment will terminate.
 
-Section 5. The Company may accommodate an employee who is restricted in the work they can perform as the result of a doctor's request that they cannot perform their regular job due to industrial injury or illness. This provision in no way requires the Company to â€œmakeâ€ work for restricted duty employees.
+Section 5. The Company may accommodate an employee who is restricted in the work they can perform as the result of a doctor's request that they cannot perform their regular job due to industrial injury or illness. This provision in no way requires the Company to "make" work for restricted duty employees.
 
--19- PAGE 20
-
+<!-- Page 20 -->
 ARTICLE XVIII
 
 DISCHARGES AND DISCIPLINARY SUSPENSIONS
@@ -571,8 +551,7 @@ Section 2. No employee shall be discharged without being warned in writing excep
 
 The Company must issue a warning notice to the affected employee within five (5) employee working days of the infraction, or five (5) employee working days from date of true discovery. Passage of time between infraction and date of discovery will be considered when evaluating appropriate discipline. If the infraction is regarding a violation of the Attendance Program it shall be presented by the Company within fifteen (15) working days after the occurrence of the violation. If the warning notice includes a suspension, the suspension shall be served immediately unless the employee and the Company agree to serve the suspension at a later time. This time frame may be extended by mutual agreement in writing between the Company and the Union due to extenuating circumstances. Verbal warnings may not be issued to a group or groups of employees. Warning notices issued to employees shall be removed from an employee's record ten (10) months from date of issue, assuming the employee remains on active status. Periods of inactive status, as reflected on the official Company HR system, will extend time on record by a like amount. The Chief Steward will be given a copy of a warning notice on the same day as issued to the employee if the Steward is available to receive such documentation.
 
--20- PAGE 21
-
+<!-- Page 21 -->
 The Company will not engage in discussions with an employee that may lead to disciplinary action without giving the employee the opportunity to request Union representation.
 
 Section 3. Just cause for discharge or disciplinary suspension shall include, but not be limited to, failure on the part of employees to comply with established Company rules.
@@ -595,8 +574,7 @@ Section 1. The Company will grant each employee one (1) week of vacation after o
 
 (c) Employees who have completed two (2) years of continuous Company service will be entitled to two (2) weeks of vacation as of the close of business each December 31 thereafter, if eligible.
 
--21- PAGE 22
-
+<!-- Page 22 -->
 (d) Employees entering their tenth (10th) year of continuous Company service will be entitled to three (3) weeks of vacation as of the close of business on December 31, of the previous year.
 
 (e) Employees who have completed ten (10) years of continuous Company service will be entitled to three (3) weeks of vacation as of the close of business each December 31 thereafter, if eligible.
@@ -613,8 +591,7 @@ Section 4. An employee's period of service shall be determined by the employee's
 
 Section 5. Those employees who do not take all of their vacation time with pay may request all remaining earned vacation pay any time within that calendar year, computed as per Section 3. Employees will be paid regular compensation for time worked. All vacation may be taken in one (1) day increments provided that two (2) working days' notice is given and the request fits within the guidelines of Section 6. In addition, once per calendar year an employee may schedule a full one (1) day vacation to cover a mandatory full overtime day with a two (2) working days' notice and approval received subject to the guidelines of the opt out language contained in Article XIII, Section 4 of this Agreement.
 
--22- PAGE 23
-
+<!-- Page 23 -->
 Section 6. Vacation will, so far as possible, be granted at a time most desired by employees. The vacation calendar will be posted by November 1st for all plant employees and will be taken down by December 1st. The final master department schedules will be posted by December 31st. Vacation slots shall be assigned by seniority, classification, and shift with first (1st) preference given to full week's requests before consideration is given to partial week's requests. A full week's request will consist of all scheduled work days in a week, excluding holidays. A partial week request will consist of any number of days less than a full week as described above. The master approved vacation schedule will be posted in an accessible secure location that can be viewed by any employee. Employees who want individual approved notices will need to fill out the available form and give it to a member of Management for signature. All vacations not requested per the schedule must be scheduled and approved in advance and will be considered based on availability and production requirements.
 
 Section 7. Eligibility for full vacation pay is based on two (2) factors, neither of which is severable.
@@ -633,8 +610,7 @@ Section 10. Time lost from work due to industrial injury or illness shall be cre
 
 Section 11. All vacation requests shall be approved or denied in writing (not verbally) as soon as possible, but not to exceed forty-eight (48) hours of having been submitted to Management. Vacation periods once scheduled cannot be changed by the Company
 
--23- PAGE 24
-
+<!-- Page 24 -->
 without mutual consent between the employee and the Company. Employees must provide at least seven (7) calendar days' notice to cancel a scheduled vacation. Management shall notify the employees of such cancellation within twenty-four (24) hours by posting the available vacation slot for sign-up by employees. The posting shall remain up for forty-eight (48) hours. Requests will be awarded based on seniority.
 
 ARTICLE XX
@@ -646,14 +622,14 @@ Section 1. No employee hired on or after the effective date of the Agreement sha
 Section 2. Seniority shall not be affected by layoffs or leaves of absence granted by the Company provided they are of:
 
 Layoff:
-â€¢ Twelve (12) months or less for employees with sixty (60) days â€“ Ten (10) years of service.
+- Twelve (12) months or less for employees with sixty (60) days - Ten (10) years of service.
 
-â€¢ Twenty-four (24) months or less for employees with ten (10) or more years of service.
+- Twenty-four (24) months or less for employees with ten (10) or more years of service.
 
 Leaves:
-â€¢ No more than twelve (12) weeks or the end of eligibility for legally mandated leave.
+- No more than twelve (12) weeks or the end of eligibility for legally mandated leave.
 
-â€¢ No more than twelve (12) months for catastrophic personal illness or injury upon verification by second opinion secured and paid for by the Company.
+- No more than twelve (12) months for catastrophic personal illness or injury upon verification by second opinion secured and paid for by the Company.
 
 Any employee on layoff or leave of absence in excess of the time specified above shall lose all seniority and shall be terminated.
 
@@ -663,8 +639,7 @@ In cases where seniority dates are the same, the last four (4) digits of an empl
 
 Section 4. Ability, qualifications, skill and job prerequisites (if any), attendance and work history records shall be considered first in making promotions. Where those
 
--24- PAGE 25
-
+<!-- Page 25 -->
 factors are equal, seniority shall prevail.
 
 Seniority shall be the controlling factor in making promotions provided the individual possesses sufficient skill and ability to perform the job, as demonstrated through the employee's attendance and work history records.
@@ -685,11 +660,10 @@ If an employee is qualified for the higher paid work at the end of the thirty (3
 
 Section 5. Layoffs and Recall: When a decrease of the work force becomes necessary due to lack of work, all probationary and temporary/contract employees shall be laid off first, provided there are employees on the Company's active payroll who have the ability, qualifications, skill, and job prerequisites (if any) to perform the
 
--25-PAGE 26
-
+<!-- Page 26 -->
 remaining work without training. If further layoffs are required, they will be made by seniority from the job classification(s) which must be reduced, provided the remaining employees within the classification are qualified to perform the remaining work without training. Further layoffs will then be made according to seniority, provided the remaining employees have the ability, qualifications, skill, and job prerequisites (if any) to perform the remaining work without training. Employees with the least seniority will be laid off first. Recall from layoff will be made in the reverse order of layoff by classification. In reference to layoff, the Company shall provide as much advance notice as possible.
 
-Section 6. Short layoffs: When it is necessary to lay off employees due to lack of work, such layoffs will be for no more than one (1) working day per week and no more than five (5) occurrences in a twelve (12) month period. Such layoffs will be considered as â€œtemporaryâ€.
+Section 6. Short layoffs: When it is necessary to lay off employees due to lack of work, such layoffs will be for no more than one (1) working day per week and no more than five (5) occurrences in a twelve (12) month period. Such layoffs will be considered as "temporary".
 
 a. Partial Departmental Shutdown: When a department is to be partially shutdown under this provision, those classifications so affected will be cut back by seniority in the classification and shift. All temporary/contract employees on that shift will be released first, provided there are employees on the Company's active payroll who have the ability, qualifications, skill, and job prerequisites (if any) to perform the remaining work without training. Those employees who are affected will be laid off and there will be no bumping to other classifications or shifts. The senior employees in each of the classifications that would be required to work would have the option of working in their classification or going home.
 
@@ -697,8 +671,7 @@ b. Entire Departmental Shutdown: When an entire department is to be shutdown und
 
 c. Voluntary Layoff: Employees within a classification that are subject to layoff reductions may elect to be voluntarily laid off. Eligibility for layoff will be determined by job classifications and seniority. Each employee will initially be eligible for up to thirteen (13) weeks of voluntary layoff; provided, however, the employee is subject to recall by the Company at any time during this period. Once an employee exhausts their thirteen (13) weeks of voluntary layoff, they will not be eligible for any further weeks of voluntary layoff until all employees within the classification have had the opportunity to participate in the voluntary layoff. The Company retains the right to determine the number of employees eligible for layoff from each classification. At the time of layoff, employees will be informed of the expected duration of the layoff. If the layoff lasts longer than the expected duration, any employee who has volunteered for the layoff may either elect to return to work (provided their seniority entitles them to do so), or remain on
 
--26- PAGE 27
-
+<!-- Page 27 -->
 voluntary layoff until recalled or the employee has accumulated a total of thirteen (13) weeks on voluntary layoff. The thirteen (13) weeks on voluntary layoff will be cumulative and may be the result of one or more voluntary layoffs.
 
 d. Lack of Work/Early Release: When employees are released early due to lack of work on any given day the following steps should be followed:
@@ -717,8 +690,7 @@ SAFETY RULES
 
 Section 1. It is hereby agreed that the Company recognizes the importance of maintaining safety provisions for the protection of the health, life, and limb of the employees. Accordingly, if a violation of Company safety rules, established and issued for the protection of the employees occurs, employees shall be disciplined, up to and including discharge. It shall be the exclusive responsibility of the Company to ensure compliance with all safety rules and regulations. Adequate safety and protective devices shall be supplied to employees by the Company on all hazardous work in accordance with State and Federal Regulations, and the Company shall make every effort to improve conditions when called to their attention. Employees shall wear and use safety devices specified by the Company. The Company agrees that such safety equipment shall be maintained in good shape and in accessible positions. The Company shall see that the shop is properly heated, lighted, and ventilated.
 
--27- PAGE 28
-
+<!-- Page 28 -->
 Section 2. The Company shall have a Workers' Safety Committee. The Committee shall be made up of bargaining unit employees and the members shall be mutually agreed upon by the Company and the Union, provided, however, that the Company shall appoint a Management representative to the Committee.
 
 ARTICLE XXII
@@ -739,8 +711,7 @@ Section 1. The Company shall not consider a leave of absence unless the probatio
 
 (f) If the employee's need for leave is foreseeable, the employee must provide the Company with advance notice.
 
--28- PAGE 29
-
+<!-- Page 29 -->
 Section 2. Seniority During a Leave: Upon return to work within the specified time period, employees shall occupy their former position and rate of pay. Failure to return by the date specified, or furnish an extension prior to the expiration of leave, will result in the employee being considered a voluntary quit. An employee who exercises a leave of absence for other than the designated purpose shall be deemed to have quit and will be immediately terminated by the Company. The Chief Steward shall receive a copy of leaves of absence granted.
 
 Seniority will accumulate for employees on medical, pregnancy and military leave. However, employees with less than three (3) years' seniority may accumulate no more than sixty (60) days seniority while on leaves other than military.
@@ -753,8 +724,7 @@ Section 3.
 
 (c) Military Leave: If an employee enters into any branch of the Armed Forces, they shall continue to accumulate seniority with the Company during the absence to the extent provided by the Governing Legislation or such other State or Federal Acts as shall be applicable to them, and shall be entitled to exercise such seniority rights upon release from service, provided that they shall apply and qualify for re-employment by the Company in accordance with the terms of the applicable Act. During such leave, health insurance coverage is suspended by the Company when provided by the military. Leaves for annual reserve training or temporary duty of less than six (6) months do not affect the reservists' insurance. Premiums are continued by the Company, less weekly contribution by the employee. In the event reservists are called to active duty and medical coverage is not provided for dependents by the military, the Company will continue dependent coverage for a maximum of twelve (12) months; six (6) months at Company expense and six (6) months paid by the reservists. At the end of twelve (12) months, the reservist will be eligible for COBRA.
 
--29- PAGE 30
-
+<!-- Page 30 -->
 (d) Jury Duty: In the event an employee is required to serve on a jury on regularly scheduled work day(s), the employee will be excused from work and will not receive a bank hour deduction for the absence on their shift. Jury duty summons must be provided to Management in advance of appearance and the employee shall be required to present proof of service upon their return to work.
 
 ARTICLE XXIII
@@ -763,11 +733,11 @@ DEATH IN IMMEDIATE FAMILY
 
 Section 1. An employee with thirty (30) days or more of continuous service with the Company, who is absent from work solely because of the death of their spouse, domestic partner, parent, child, sibling, parent in-law, grandparent, grandchildren, great grandchildren, or great grandparents, shall upon written request receive up to a five (5) day leave of absence by the Company.
 
-â€¢ Three (3) days shall be paid by the Company. Employees may use other leave balances available, including available vacation pay or paid sick leave, for the other two (2) days.
+- Three (3) days shall be paid by the Company. Employees may use other leave balances available, including available vacation pay or paid sick leave, for the other two (2) days.
 
-â€¢ The leave must be completed within three (3) months of the date of death.
+- The leave must be completed within three (3) months of the date of death.
 
-â€¢ The days of leave of absence do not need to be consecutive.
+- The days of leave of absence do not need to be consecutive.
 
 Section 2. An employee with thirty (30) days or more of continuous service with the Company, who is absent from work solely because of the death of other family members not listed above, shall be granted up to three (3) days unpaid time off with sufficient evidence of relationship. Upon request, an employee shall be granted additional time off. This will be handled on a case-by-case basis.
 
@@ -775,8 +745,7 @@ Section 3. This leave of absence shall be taken during regular working days betw
 
 Section 4. If requested employees must provide documentation of the death of the family member within thirty (30) days of the first day of leave. Documentation includes but is not limited to a death certificate, a published obituary, or written verification of death, burial or memorial services from a mortuary, funeral home, burial society, crematorium, religious institution or governmental agency.
 
--30- PAGE 31
-
+<!-- Page 31 -->
 In all instances, these provisions will comply with all applicable local, state, or federal laws or regulations.
 
 ARTICLE XXIV
@@ -799,15 +768,14 @@ TRUST FUND DELINQUENCY
 
 In the event any Company becomes delinquent in the payments of the required contributions to the Local Union 1710 International Brotherhood of Electrical Workers Pension Fund, created by this Agreement, and in the event the designated Union Official has given at least seventy-two (72) hours' notice of such delinquency in contributions to such Funds, the Union and/or the designated Board of Trustees shall have the right to take whatever action deemed necessary, including, but not limited to,
 
--31- PAGE 32
-
+<!-- Page 32 -->
 the right to take economic action and/or legal action, until all such delinquent contributions are made.
 
 ARTICLE XXVI
 
 CLASSIFICATIONS AND RATES OF PAY
 
-Section 1. The Schedule of wage rates and job classifications in Appendix â€œAâ€ is attached hereto and made part of this Agreement.
+Section 1. The Schedule of wage rates and job classifications in Appendix "A" is attached hereto and made part of this Agreement.
 
 Section 2. A wage increase shall be applied to the hourly rate of pay of the employees covered by this Agreement working on the following classifications and shall be paid as follows:
 
@@ -827,13 +795,12 @@ Section 2. A wage increase shall be applied to the hourly rate of pay of the emp
 | General Laborer | $18.50 | $19.01 | $19.53 |
 | Logistics Coordinator | $26.00 | $26.72 | $27.45 |
 
-All new hires for the Distribution Attendant position will be hired at the Distribution Attendant entry level rate of one dollar and fifty cents ($1.50) per hour less than the current Distribution Attendant rate and must fully qualify as a Distribution Attendant by the time they complete probation. Once the probationary period of one hundred eighty (180) days has been completed the employee will be paid at the applicable Distribution Attendant rate of pay as per Appendix â€œAâ€.
+All new hires for the Distribution Attendant position will be hired at the Distribution Attendant entry level rate of one dollar and fifty cents ($1.50) per hour less than the current Distribution Attendant rate and must fully qualify as a Distribution Attendant by the time they complete probation. Once the probationary period of one hundred eighty (180) days has been completed the employee will be paid at the applicable Distribution Attendant rate of pay as per Appendix "A".
 
 All new hires for the Assembly Cell Operator will be hired at the Assembly Cell Operator entry level rate of one dollar ($1.00) per hour less than the current Assembly
 
--32- PAGE 33
-
-Cell Operator rate and must fully qualify as an Assembly Cell Operator by the time they complete probation. Once the probationary period of one hundred eighty (180) days has been completed the employee will be paid at the applicable Assembly Cell Operator rate of pay as per Appendix â€œAâ€.
+<!-- Page 33 -->
+Cell Operator rate and must fully qualify as an Assembly Cell Operator by the time they complete probation. Once the probationary period of one hundred eighty (180) days has been completed the employee will be paid at the applicable Assembly Cell Operator rate of pay as per Appendix "A".
 
 Section 3. Deferred Increases: All employees receiving wages higher than the rates reflected in the Appendix because of the deferred increase received under prior Agreements shall continue to receive such increases under all circumstances for the duration of this Agreement.
 
@@ -851,8 +818,7 @@ The Union may, within thirty (30) days of receiving the written description and 
 
 Section 8. It is the intent and purpose hereof to establish the minimum wage rates that shall be paid to any employee performing the functions of the various jobs as classified, but it is not intended to prohibit employees from temporarily performing the functions of jobs in classifications other than the one in which they are rated at their established wage rate.
 
--33- PAGE 34
-
+<!-- Page 34 -->
 Section 9. In the event an employee claims they have been improperly classified, a thorough investigation shall be made and the matter shall be handled as a grievance as provided for in the Agreement. In the event the employee's claim is upheld, the change in classification and rate of pay shall be retroactive to the date when the claim was filed.
 
 Section 10. Promotions and reclassifications from one grade to another grade, or from one classification to another classification, shall be made in accordance with the availability of work as per job classifications and descriptions referred to in Section 1 of this Article, and provided that the individual possesses the necessary ability and skill to perform such work as may be required of this classification.
@@ -873,8 +839,7 @@ INTERPRETATION AND VALIDITY
 
 Section 1. This Agreement contains all of the agreements, stipulations, and provisions agreed upon by the parties hereto, and no representative of either party has authority to make and neither party shall be bound by any statement, representation, agreement, stipulation, provision or practice existing made prior to the execution of this Agreement or during these contract negotiations and not set forth herein.
 
--34- PAGE 35
-
+<!-- Page 35 -->
 Section 2. Should any provision of this Agreement be declared illegal by any court of competent jurisdiction, such provisions shall immediately become null and void, leaving the remainder of the Agreement in full force and effect and the parties shall thereupon seek to negotiate substitute provisions which are in conformity with the applicable laws.
 
 All provisions of this Agreement shall be subject to and superseded by the laws, rules, regulations, and orders which may be imposed by the Government of the United States and the State of California.
@@ -899,9 +864,8 @@ EMPLOYMENT OF TEMPORARY EMPLOYEES
 
 From time to time, business necessities may warrant the need for temporary/contract employees hired by the Company or through a temporary employment agency. No temporary/contract employees shall be utilized if there are any
 
--35- PAGE 36
-
-regular employees on layoff. Temporary/contract employment will not exceed ninety (90) calendar days. If the employment of a temporary/contract employee is terminated prior to their ninetieth (90th) day of employment and that person is re-employed within six (6) months of their termination date as a temporary/contract employee, the prior period of temporary/contract employment will count toward the ninety (90) day maximum period of temporary/contract employment prior to becoming a regular employee. Temporary/contract employees who are converted to the Company payroll and become regular employees are covered by the Agreement, will serve an additional ninety (90) day probationary period (for a total of 180 days) and will receive a Service Date that credits time spent working for the Company as a temporary/contract employee (Service date drives seniority, bank hours and vacation). The Company will provide start dates of temporary employees to the Union upon request. Any employee that is not hired on or before the ninetieth (90th) calendar day shall receive retro pay as per Appendix â€œAâ€ including shift premium beginning on the ninety first (91st) calendar day.
+<!-- Page 36 -->
+regular employees on layoff. Temporary/contract employment will not exceed ninety (90) calendar days. If the employment of a temporary/contract employee is terminated prior to their ninetieth (90th) day of employment and that person is re-employed within six (6) months of their termination date as a temporary/contract employee, the prior period of temporary/contract employment will count toward the ninety (90) day maximum period of temporary/contract employment prior to becoming a regular employee. Temporary/contract employees who are converted to the Company payroll and become regular employees are covered by the Agreement, will serve an additional ninety (90) day probationary period (for a total of 180 days) and will receive a Service Date that credits time spent working for the Company as a temporary/contract employee (Service date drives seniority, bank hours and vacation). The Company will provide start dates of temporary employees to the Union upon request. Any employee that is not hired on or before the ninetieth (90th) calendar day shall receive retro pay as per Appendix "A" including shift premium beginning on the ninety first (91st) calendar day.
 
 Temporary/contract employees shall not work overtime unless Acuity Brands employees in their classification and shift have been offered the overtime and declined to work the overtime.
 
@@ -909,7 +873,7 @@ ARTICLE XXX
 
 SEVERANCE PAY
 
-Employees having one (1) or more years of continuous employment with the Company who lose their employment as a direct result of the Companyâ€™s decision to close the distribution facility shall receive severance pay. Such payment shall be equal to three hundred dollars ($300.00) for each full one (1) year of continuous service as shown by seniority standing.
+Employees having one (1) or more years of continuous employment with the Company who lose their employment as a direct result of the Company's decision to close the distribution facility shall receive severance pay. Such payment shall be equal to three hundred dollars ($300.00) for each full one (1) year of continuous service as shown by seniority standing.
 
 The Company and Union agree that this severance pay provision has been negotiated between them for the purpose of satisfying whatever legal obligations, if any, the Company has with respect to negotiate further with the Union regarding either the decision to discontinue distribution operations or the effects of such discontinuation on the effected employees. In return for the severance pay negotiated in this provision, the Union specifically waives whatever rights, if any, it might have to negotiate further with the Company regarding any decision to close the distribution facility, or the effects of such decision on the effected employees.
 
@@ -919,8 +883,7 @@ ARTICLE XXXI
 
 Effective January 1, 2000, implement a non-matching 401(k) plan for hourly bargaining unit employees.
 
--36- PAGE 37
-
+<!-- Page 37 -->
 ARTICLE XXXII
 
 INVENTORY
@@ -937,42 +900,40 @@ Scope. All Union nonexempt employees who work in California for thirty (30) or m
 
 Amount. A covered employee has available forty (40) hours or five (5) days of paid sick leave beginning on July 1, 2024, and on July 1 of each year going forward. Paid sick leave hours do not accrue or carry over annually such that an employee will not have more than forty (40) hours or five (5) days of paid sick leave at any time. Unused paid sick leave hours cannot be converted to compensation at the end of the year or upon separation of employment.
 
-Use. Upon an employeeâ€™s oral or written request, the employee may use paid sick leave for the preventative care, diagnosis care or treatment of an existing health condition of the employee or the employeeâ€™s family member. An employee who is a victim of domestic violence, sexual assault, or stalking may also use paid sick leave to participate in the activities listed in Sections 230Â© and 230.1(a) of the California Labor Code. Each individual absence where an employee uses Paid Sick Leave will be taken at a minimum of two (2) hours. Any time after two (2) hours will be full hour increments (Example: 3, 4 or 5 hours, etc.).
+Use. Upon an employee's oral or written request, the employee may use paid sick leave for the preventative care, diagnosis care or treatment of an existing health condition of the employee or the employee's family member. An employee who is a victim of domestic violence, sexual assault, or stalking may also use paid sick leave to participate in the activities listed in Sections 230(c) and 230.1(a) of the California Labor Code. Each individual absence where an employee uses Paid Sick Leave will be taken at a minimum of two (2) hours. Any time after two (2) hours will be full hour increments (Example: 3, 4 or 5 hours, etc.).
 
-Notice to Company. If the need for paid sick leave is foreseeable, the employee must provide reasonable advance notice to the Companyâ€™s Human Resources
+Notice to Company. If the need for paid sick leave is foreseeable, the employee must provide reasonable advance notice to the Company's Human Resources
 
--37- PAGE 38
-
+<!-- Page 38 -->
 Department. If the need for paid sick leave is unforeseeable, the employee shall provide notice of the need for leave as soon as practicable.
 
-Payment. The Company will provide compensation for paid sick leave no later than the payday for the next regular payroll period after the sick leave was taken. The rate of pay for paid sick leave shall be the employeeâ€™s regular hourly rate of pay. If in the ninety (90) days of employment before the paid sick leave was taken, the employee: (1) had different hourly rates of pay, (2) was paid by commission or piece rate or (3) was a non-exempt salaried employee, the rate of pay will be calculated by dividing the employeeâ€™s total wages, not including overtime premium pay, by the employeeâ€™s total hour worked in the full pay periods of the prior ninety (90) days of employment.
+Payment. The Company will provide compensation for paid sick leave no later than the payday for the next regular payroll period after the sick leave was taken. The rate of pay for paid sick leave shall be the employee's regular hourly rate of pay. If in the ninety (90) days of employment before the paid sick leave was taken, the employee: (1) had different hourly rates of pay, (2) was paid by commission or piece rate or (3) was a non-exempt salaried employee, the rate of pay will be calculated by dividing the employee's total wages, not including overtime premium pay, by the employee's total hour worked in the full pay periods of the prior ninety (90) days of employment.
 
 In the case that an employee has less than 2 hours remaining in their CA Sick bucket, the employee shall be entitled to utilize the remaining time in a single increment.
 
-Paid sick leave taken before or after a designated holiday per Article XIV shall be considered â€œexcusedâ€ time off and the employee shall not lose their holiday pay.
+Paid sick leave taken before or after a designated holiday per Article XIV shall be considered "excused" time off and the employee shall not lose their holiday pay.
 
 KAIZEN EVENTS
 
 A Kaizen event shall be the preferred method used to establish and/or modify production standards. The applicable Steward and Union Business Representative will be notified and invited to participate in any Kaizen or any other event which may be related to the possible establishment and/or modification of production standards. Employees familiar with the process shall participate in the Kaizen as follows:
 
-â€¢ Take observations/measures of the current process to validate the existing standard and/or establish the baseline for improvement.
+- Take observations/measures of the current process to validate the existing standard and/or establish the baseline for improvement.
 
-â€¢ Identify areas of waste.
+- Identify areas of waste.
 
-â€¢ Brainstorm solutions/modifications to eliminate waste and/or to improve the process.
+- Brainstorm solutions/modifications to eliminate waste and/or to improve the process.
 
-â€¢ Implement the solutions.
+- Implement the solutions.
 
-â€¢ Take observations/measures of the revised process to determine the new/modified standard.
+- Take observations/measures of the revised process to determine the new/modified standard.
 
-â€¢ Determine the appropriate implementation time for the new/modified standard.
+- Determine the appropriate implementation time for the new/modified standard.
 
-â€¢ Implement new/modified standard.
+- Implement new/modified standard.
 
 Appropriate notice shall be given to the Union and employees prior to the implementation of the applicable modified standard work.
 
--38- PAGE 39
-
+<!-- Page 39 -->
 This Agreement is subject to approval by the International President.
 
 Signed by the Employer:
@@ -1024,13 +985,12 @@ International President
 This approval does not make the
 International a party to this agreement.
 
--39- PAGE 40
-
+<!-- Page 40 -->
 LETTER OF AGREEMENT
 
 LABOR / MANAGEMENT COMMITTEE
 
-The following confirms the partiesâ€™ agreement reached concurrently with the 2009 Negotiations between Acuity Brands Lighting and Local Union 1710, IBEW. It is agreed that effective November 1, 2013 a Labor Management Committee will be established, this committee shall meet on a bi-monthly basis (every two (2) months) to strive to improve communications and working relationships. Topics of discussion may include: new/amended policies, production standards, cross-training calendar and Kaizen events.
+The following confirms the parties' agreement reached concurrently with the 2009 Negotiations between Acuity Brands Lighting and Local Union 1710, IBEW. It is agreed that effective November 1, 2013 a Labor Management Committee will be established, this committee shall meet on a bi-monthly basis (every two (2) months) to strive to improve communications and working relationships. Topics of discussion may include: new/amended policies, production standards, cross-training calendar and Kaizen events.
 
 For the Company:
 
@@ -1040,8 +1000,7 @@ For the Union:
 
 ________________________________
 
-
-Letter of Intent â€“ WRMDC
+Letter of Intent - WRMDC
 
 October 2013 Contract Negotiations
 
@@ -1055,7 +1014,5 @@ For the Union:
 
 ________________________________
 
--40- PAGE 41
-
+<!-- Page 41 -->
 [TRANSCRIPTION CHECK NEEDED]
-

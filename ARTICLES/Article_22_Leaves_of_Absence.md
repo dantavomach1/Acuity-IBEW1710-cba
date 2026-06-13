@@ -1,4 +1,4 @@
-﻿Page References: PAGE 28, PAGE 29, PAGE 30
+<!-- Page 28 -->
 
 ARTICLE XXII
 
@@ -18,8 +18,7 @@ Section 1. The Company shall not consider a leave of absence unless the probatio
 
 (f) If the employee's need for leave is foreseeable, the employee must provide the Company with advance notice.
 
--28- PAGE 29
-
+<!-- Page 29 -->
 Section 2. Seniority During a Leave: Upon return to work within the specified time period, employees shall occupy their former position and rate of pay. Failure to return by the date specified, or furnish an extension prior to the expiration of leave, will result in the employee being considered a voluntary quit. An employee who exercises a leave of absence for other than the designated purpose shall be deemed to have quit and will be immediately terminated by the Company. The Chief Steward shall receive a copy of leaves of absence granted.
 
 Seniority will accumulate for employees on medical, pregnancy and military leave. However, employees with less than three (3) years' seniority may accumulate no more than sixty (60) days seniority while on leaves other than military.
@@ -32,7 +31,5 @@ Section 3.
 
 (c) Military Leave: If an employee enters into any branch of the Armed Forces, they shall continue to accumulate seniority with the Company during the absence to the extent provided by the Governing Legislation or such other State or Federal Acts as shall be applicable to them, and shall be entitled to exercise such seniority rights upon release from service, provided that they shall apply and qualify for re-employment by the Company in accordance with the terms of the applicable Act. During such leave, health insurance coverage is suspended by the Company when provided by the military. Leaves for annual reserve training or temporary duty of less than six (6) months do not affect the reservists' insurance. Premiums are continued by the Company, less weekly contribution by the employee. In the event reservists are called to active duty and medical coverage is not provided for dependents by the military, the Company will continue dependent coverage for a maximum of twelve (12) months; six (6) months at Company expense and six (6) months paid by the reservists. At the end of twelve (12) months, the reservist will be eligible for COBRA.
 
--29- PAGE 30
-
+<!-- Page 30 -->
 (d) Jury Duty: In the event an employee is required to serve on a jury on regularly scheduled work day(s), the employee will be excused from work and will not receive a bank hour deduction for the absence on their shift. Jury duty summons must be provided to Management in advance of appearance and the employee shall be required to present proof of service upon their return to work.
-

@@ -1,4 +1,4 @@
-﻿Page References: PAGE 21, PAGE 22, PAGE 23, PAGE 24
+<!-- Page 21 -->
 
 ARTICLE XIX
 
@@ -12,8 +12,7 @@ Section 1. The Company will grant each employee one (1) week of vacation after o
 
 (c) Employees who have completed two (2) years of continuous Company service will be entitled to two (2) weeks of vacation as of the close of business each December 31 thereafter, if eligible.
 
--21- PAGE 22
-
+<!-- Page 22 -->
 (d) Employees entering their tenth (10th) year of continuous Company service will be entitled to three (3) weeks of vacation as of the close of business on December 31, of the previous year.
 
 (e) Employees who have completed ten (10) years of continuous Company service will be entitled to three (3) weeks of vacation as of the close of business each December 31 thereafter, if eligible.
@@ -30,8 +29,7 @@ Section 4. An employee's period of service shall be determined by the employee's
 
 Section 5. Those employees who do not take all of their vacation time with pay may request all remaining earned vacation pay any time within that calendar year, computed as per Section 3. Employees will be paid regular compensation for time worked. All vacation may be taken in one (1) day increments provided that two (2) working days' notice is given and the request fits within the guidelines of Section 6. In addition, once per calendar year an employee may schedule a full one (1) day vacation to cover a mandatory full overtime day with a two (2) working days' notice and approval received subject to the guidelines of the opt out language contained in Article XIII, Section 4 of this Agreement.
 
--22- PAGE 23
-
+<!-- Page 23 -->
 Section 6. Vacation will, so far as possible, be granted at a time most desired by employees. The vacation calendar will be posted by November 1st for all plant employees and will be taken down by December 1st. The final master department schedules will be posted by December 31st. Vacation slots shall be assigned by seniority, classification, and shift with first (1st) preference given to full week's requests before consideration is given to partial week's requests. A full week's request will consist of all scheduled work days in a week, excluding holidays. A partial week request will consist of any number of days less than a full week as described above. The master approved vacation schedule will be posted in an accessible secure location that can be viewed by any employee. Employees who want individual approved notices will need to fill out the available form and give it to a member of Management for signature. All vacations not requested per the schedule must be scheduled and approved in advance and will be considered based on availability and production requirements.
 
 Section 7. Eligibility for full vacation pay is based on two (2) factors, neither of which is severable.
@@ -50,7 +48,5 @@ Section 10. Time lost from work due to industrial injury or illness shall be cre
 
 Section 11. All vacation requests shall be approved or denied in writing (not verbally) as soon as possible, but not to exceed forty-eight (48) hours of having been submitted to Management. Vacation periods once scheduled cannot be changed by the Company
 
--23- PAGE 24
-
+<!-- Page 24 -->
 without mutual consent between the employee and the Company. Employees must provide at least seven (7) calendar days' notice to cancel a scheduled vacation. Management shall notify the employees of such cancellation within twenty-four (24) hours by posting the available vacation slot for sign-up by employees. The posting shall remain up for forty-eight (48) hours. Requests will be awarded based on seniority.
-

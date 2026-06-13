@@ -1,4 +1,4 @@
-﻿Page References: PAGE 6, PAGE 7, PAGE 8
+<!-- Page 6 -->
 
 ARTICLE X
 
@@ -6,8 +6,7 @@ GRIEVANCE PROCEDURE
 
 Section 1. All disputes which arise as to the meaning, application, or interpretation of this Agreement shall be adjusted in the following manner:
 
--6- PAGE 7
-
+<!-- Page 7 -->
 Step 1. Between the employee and the Supervisor of his department. Area Steward will be present, at the request of the employee.
 
 With respect to Step 1, grievances shall be reported to the Supervisor within five (5) calendar days from the date of occurrence and shall be answered within five (5) calendar days.
@@ -30,9 +29,7 @@ Section 4. In the event the Company or the Union believes it has been aggrieved 
 
 Section 5. Subject to the provisions of this Agreement, through the representation of the Union, an aggrieved employee shall have the right to a hearing on any differences
 
--7- PAGE 8
-
+<!-- Page 8 -->
 of opinion as to the competency of an employee selected to fill a new position, vacancy, promotion, or demotion, discipline administered, layoffs, discharge, or alleged discrimination. Such hearings shall follow the established grievance procedure.
 
 Section 6. Under no circumstances shall the Company dismiss or otherwise discriminate against an employee for making a complaint or giving evidence with respect to an alleged violation of any provisions of this Agreement.
-

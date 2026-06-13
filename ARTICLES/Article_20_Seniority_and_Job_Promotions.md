@@ -1,4 +1,4 @@
-﻿Page References: PAGE 24, PAGE 25, PAGE 26, PAGE 27
+<!-- Page 24 -->
 
 ARTICLE XX
 
@@ -9,14 +9,14 @@ Section 1. No employee hired on or after the effective date of the Agreement sha
 Section 2. Seniority shall not be affected by layoffs or leaves of absence granted by the Company provided they are of:
 
 Layoff:
-â€¢ Twelve (12) months or less for employees with sixty (60) days â€“ Ten (10) years of service.
+- Twelve (12) months or less for employees with sixty (60) days - Ten (10) years of service.
 
-â€¢ Twenty-four (24) months or less for employees with ten (10) or more years of service.
+- Twenty-four (24) months or less for employees with ten (10) or more years of service.
 
 Leaves:
-â€¢ No more than twelve (12) weeks or the end of eligibility for legally mandated leave.
+- No more than twelve (12) weeks or the end of eligibility for legally mandated leave.
 
-â€¢ No more than twelve (12) months for catastrophic personal illness or injury upon verification by second opinion secured and paid for by the Company.
+- No more than twelve (12) months for catastrophic personal illness or injury upon verification by second opinion secured and paid for by the Company.
 
 Any employee on layoff or leave of absence in excess of the time specified above shall lose all seniority and shall be terminated.
 
@@ -26,8 +26,7 @@ In cases where seniority dates are the same, the last four (4) digits of an empl
 
 Section 4. Ability, qualifications, skill and job prerequisites (if any), attendance and work history records shall be considered first in making promotions. Where those
 
--24- PAGE 25
-
+<!-- Page 25 -->
 factors are equal, seniority shall prevail.
 
 Seniority shall be the controlling factor in making promotions provided the individual possesses sufficient skill and ability to perform the job, as demonstrated through the employee's attendance and work history records.
@@ -48,11 +47,10 @@ If an employee is qualified for the higher paid work at the end of the thirty (3
 
 Section 5. Layoffs and Recall: When a decrease of the work force becomes necessary due to lack of work, all probationary and temporary/contract employees shall be laid off first, provided there are employees on the Company's active payroll who have the ability, qualifications, skill, and job prerequisites (if any) to perform the
 
--25-PAGE 26
-
+<!-- Page 26 -->
 remaining work without training. If further layoffs are required, they will be made by seniority from the job classification(s) which must be reduced, provided the remaining employees within the classification are qualified to perform the remaining work without training. Further layoffs will then be made according to seniority, provided the remaining employees have the ability, qualifications, skill, and job prerequisites (if any) to perform the remaining work without training. Employees with the least seniority will be laid off first. Recall from layoff will be made in the reverse order of layoff by classification. In reference to layoff, the Company shall provide as much advance notice as possible.
 
-Section 6. Short layoffs: When it is necessary to lay off employees due to lack of work, such layoffs will be for no more than one (1) working day per week and no more than five (5) occurrences in a twelve (12) month period. Such layoffs will be considered as â€œtemporaryâ€.
+Section 6. Short layoffs: When it is necessary to lay off employees due to lack of work, such layoffs will be for no more than one (1) working day per week and no more than five (5) occurrences in a twelve (12) month period. Such layoffs will be considered as "temporary".
 
 a. Partial Departmental Shutdown: When a department is to be partially shutdown under this provision, those classifications so affected will be cut back by seniority in the classification and shift. All temporary/contract employees on that shift will be released first, provided there are employees on the Company's active payroll who have the ability, qualifications, skill, and job prerequisites (if any) to perform the remaining work without training. Those employees who are affected will be laid off and there will be no bumping to other classifications or shifts. The senior employees in each of the classifications that would be required to work would have the option of working in their classification or going home.
 
@@ -60,8 +58,7 @@ b. Entire Departmental Shutdown: When an entire department is to be shutdown und
 
 c. Voluntary Layoff: Employees within a classification that are subject to layoff reductions may elect to be voluntarily laid off. Eligibility for layoff will be determined by job classifications and seniority. Each employee will initially be eligible for up to thirteen (13) weeks of voluntary layoff; provided, however, the employee is subject to recall by the Company at any time during this period. Once an employee exhausts their thirteen (13) weeks of voluntary layoff, they will not be eligible for any further weeks of voluntary layoff until all employees within the classification have had the opportunity to participate in the voluntary layoff. The Company retains the right to determine the number of employees eligible for layoff from each classification. At the time of layoff, employees will be informed of the expected duration of the layoff. If the layoff lasts longer than the expected duration, any employee who has volunteered for the layoff may either elect to return to work (provided their seniority entitles them to do so), or remain on
 
--26- PAGE 27
-
+<!-- Page 27 -->
 voluntary layoff until recalled or the employee has accumulated a total of thirteen (13) weeks on voluntary layoff. The thirteen (13) weeks on voluntary layoff will be cumulative and may be the result of one or more voluntary layoffs.
 
 d. Lack of Work/Early Release: When employees are released early due to lack of work on any given day the following steps should be followed:
@@ -73,4 +70,3 @@ d. Lack of Work/Early Release: When employees are released early due to lack of 
 Section 7. Employees who formerly held a classification and who have been demoted because of reduction of force will be considered to have prior rights to return to the job within six (6) months should the opening occur, before the Company seeks to fill the position by posting.
 
 Section 8. Any employee who is promoted to or transferred to a position with the Company not covered by the Agreement shall retain what seniority they had for a period of four (4) months from the date of such transfer or promotion. Should such employee be returned to the bargaining unit within the above period, such employee shall be entitled to their classification and current rate of pay within that classification without loss of any seniority. Should such transfer or promotion exceed four (4) months, the employee's bargaining unit seniority shall be terminated.
-

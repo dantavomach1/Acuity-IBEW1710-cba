@@ -1,4 +1,4 @@
-﻿Page References: PAGE 14, PAGE 15, PAGE 16
+<!-- Page 14 -->
 
 ARTICLE XIV
 
@@ -29,8 +29,7 @@ Section 4. When one of the above-mentioned holidays falls on the Saturday, it sh
 
 (b) Should the Company recognize the above-mentioned Friday as the holiday, the employees shall work four (4) days and be paid for five (5) days.
 
--14- PAGE 15
-
+<!-- Page 15 -->
 (c) Employees working on the Continuous Operations shall observe the holidays on the actual day of the holiday regardless of their work schedule.
 
 (d) For employees working on 3rd shift, holidays that fall on Monday shall be recognized on Sunday night and Tuesday on Monday night, etc.
@@ -47,13 +46,11 @@ When the Christmas Eve and Christmas Day falls on a Sunday and Monday it shall b
 
 When the New Year's Eve and New Year's Day falls on a Sunday and Monday it shall be recognized on the Monday and Tuesday immediately following the holiday and no mandatory overtime shall be scheduled on the actual day of the holidays (Sunday and Monday).
 
-Section 6. No work shall be performed on Labor Day, except to protect life and property. Work performed on New Year's Eve, New Year's Day, President's Day, Good Friday, Memorial Day, Fourth of July, Labor Day, Thanksgiving Day, the Friday after Thanksgiving, Christmas Eve and Christmas Day, shall be paid for at the rate of two and one-half (2Â½) times the employee's regular rate in lieu of holiday pay.
+Section 6. No work shall be performed on Labor Day, except to protect life and property. Work performed on New Year's Eve, New Year's Day, President's Day, Good Friday, Memorial Day, Fourth of July, Labor Day, Thanksgiving Day, the Friday after Thanksgiving, Christmas Eve and Christmas Day, shall be paid for at the rate of two and one-half (2 1/2) times the employee's regular rate in lieu of holiday pay.
 
 Section 7. Shift premiums will be applied to holiday pay.
 
 Section 8. An employee shall take their birthday holiday on any date of the week in which it occurs. An employee has an obligation to notify their supervisor and/or the
 
--15- PAGE 16
-
+<!-- Page 16 -->
 Human Resources Department at least two (2) weeks prior to the birthday holiday. An employee shall have option to take their birthday off or work and receive the holiday pay at their straight hourly rate of pay. During Physical Inventory, employee birthday holidays will be limited to two (2) employees per day.
-

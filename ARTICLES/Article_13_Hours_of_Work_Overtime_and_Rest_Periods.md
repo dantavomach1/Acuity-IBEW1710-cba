@@ -1,4 +1,4 @@
-﻿Page References: PAGE 9, PAGE 10, PAGE 11, PAGE 12, PAGE 13, PAGE 14
+<!-- Page 9 -->
 
 ARTICLE XIII
 
@@ -29,8 +29,7 @@ See Article XVI, Shifts, Section 5. Continuous Operations.
 
 Section 3. Work performed in excess of eight (8) hours per day shall be paid at the rate of time and one half (1 1/2) for the first four (4) hours and two (2) times the regular
 
--9- PAGE 10
-
+<!-- Page 10 -->
 rate thereafter. The first eight (8) hours worked on Saturday shall be paid at a rate of time and one half (1 1/2) and two (2) times the regular rate for hours worked thereafter. Where it is necessary to work on Sunday, employees will be paid for all hours worked on Sunday at two (2) times the regular rate. However, an employee who is absent during the regularly scheduled work week, Monday through Friday, may be scheduled to work on Saturday and paid at the pay rate applicable Monday through Friday, unless the absence was excused by Management or pursuant to the Agreement.
 
 If the Company (or employees) wish to change the starting and stopping time of the employees' normal eight (8) hour shift (exclusive of scheduled overtime prior to the beginning and/or the end of the employees normal shift) so that the employees are only scheduled for eight (8) hours work, such change will be implemented with a sixty percent (60%) majority vote of the employees whose hours would change upon mutual agreement. A signed memorandum of agreement between the Company and the Union shall be required to implement the change and shall include the results and date of the vote, starting and stopping time of shift, the duration of the change and the effective date. The Company reserves the right to deny any request, regardless of a vote, to change the starting and/or stopping time of employees. The Union will be notified and the results will be posted at the time clock.
@@ -43,17 +42,16 @@ NOTE: The following are examples only and consequently would apply to all establ
 
 Example #1 - Shift Change Before Normal Shift
 
-8-hour normal shift:      6:00 a.m. â€“ 2:30 p.m.
-8-hour shift change:      5:00 a.m. â€“ 1:30 p.m.
+8-hour normal shift:      6:00 a.m. - 2:30 p.m.
+8-hour shift change:      5:00 a.m. - 1:30 p.m.
 
 In this example the employee would be paid two (2) times the regular rate from 5:00 a.m. to the normal start time of 6:00 a.m. unless the change was mutually agreed to by the Union and the Company.
 
--10- PAGE 11
+<!-- Page 11 -->
+Example #2 - Shift Change After Normal Shift
 
-Example #2 â€“ Shift Change After Normal Shift
-
-8-hour normal shift:      6:00 a.m. â€“ 2:30 p.m.
-8-hour shift change:      7:00 a.m. â€“ 3:30 p.m.
+8-hour normal shift:      6:00 a.m. - 2:30 p.m.
+8-hour shift change:      7:00 a.m. - 3:30 p.m.
 
 In this example #2 above the employee would be paid two (2) times the regular rate from 2:30 p.m. to the normal end time of 3:30 p.m. unless the change was mutually agreed to by the Union and the Company.
 
@@ -65,25 +63,24 @@ NOTE: The following is an example only and consequently would apply to all estab
 
 Example #3 - Scheduled Overtime
 
-8-hour normal shift:      6:00 a.m. â€“ 2:30 p.m.
+8-hour normal shift:      6:00 a.m. - 2:30 p.m.
 
-Scheduled Overtime:       5:00 a.m. â€“ 2:30 p.m.
+Scheduled Overtime:       5:00 a.m. - 2:30 p.m.
                           or
-                          6:00 a.m. â€“ 3:30 p.m.
+                          6:00 a.m. - 3:30 p.m.
 
-In this example #3 above overtime is scheduled prior to the beginning of shift (5:00 a.m. â€“ 2:30 p.m.) or at the end of shift (6:00 a.m. â€“ 3:30 p.m.). In such cases one and one-half (1Â½) times will be paid for those hours worked in excess of eight (8) hours because the employee's normal eight (8) hours shift remains the same, with only hours added to the regular shift of 6:00 a.m. â€“ 2:30 p.m.
+In this example #3 above overtime is scheduled prior to the beginning of shift (5:00 a.m. - 2:30 p.m.) or at the end of shift (6:00 a.m. - 3:30 p.m.). In such cases one and one-half (1 1/2) times will be paid for those hours worked in excess of eight (8) hours because the employee's normal eight (8) hours shift remains the same, with only hours added to the regular shift of 6:00 a.m. - 2:30 p.m.
 
 Cancelled Overtime: When weekend overtime, either mandatory or voluntary, is scheduled and later cancelled, the Company will notify the impacted associates of the cancellation within the first four (4) hours of the impacted shift on Friday. Failure to notify by this deadline will result in the cancelled overtime day(s) counting as one (1) of the three (3) consecutive Saturdays or two (2) consecutive Sundays noted above. This provision shall not apply when the cancellation is due to circumstances beyond the Company's control (accident, flood, power outage, natural disaster, or other events unrelated to normal business operations).
 
 Section 6. The Company has the right to require employees to work overtime as may be necessary to meet operational requirements. Employees who are required to work overtime will be notified by a posting as follows and shall remain posted until the beginning of the scheduled overtime:
 
-â€¢ Daily Overtime â€“ Eight (8) hour Shifts â€“ Not later than the end of the employee's previous scheduled shift (including Overtime).
+- Daily Overtime - Eight (8) hour Shifts - Not later than the end of the employee's previous scheduled shift (including Overtime).
 
--11- PAGE 12
+<!-- Page 12 -->
+- Daily Overtime - Continuous Operations Shifts - Not later than one-half way into the employee's previous scheduled shift.
 
-â€¢ Daily Overtime â€“ Continuous Operations Shifts â€“ Not later than one-half way into the employee's previous scheduled shift.
-
-â€¢ Weekend Overtime â€“ Eight (8) hour Shifts â€“ Within the first four (4) hours of the start of the employee's previous scheduled shift.
+- Weekend Overtime - Eight (8) hour Shifts - Within the first four (4) hours of the start of the employee's previous scheduled shift.
 
 Employees are required to sign the voluntary overtime posting while working their scheduled shift to be eligible to work the overtime. Once an employee signs the posting, they cannot remove their name from the posting.
 
@@ -99,8 +96,7 @@ Excused Mandatory Overtime: Employees scheduled to work mandatory overtime shall
 
 Opt-Out Overtime: The company shall allow employees to request an opt out of Saturday or Sunday overtime two (2) times per calendar year. The Company's approval will not exceed the first (1st) ten percent (10%) of the number of employees scheduled per classification per shift who request to opt out. Each day shall count as one (1) of the employee's two (2) opportunities to opt out. Once an opt out is approved the
 
--12- PAGE 13
-
+<!-- Page 13 -->
 employee may not revoke it. If mandatory overtime is cancelled by the Company, the opt out is not considered to be used. Opt-outs will be awarded on a first come first serve basis and may be entered no sooner than the Monday of the work week in which the overtime is scheduled. For opt-outs entered the same day, seniority shall be the controlling factor.
 
 Section 7. Distribution Center Overtime: Available overtime work shall be offered on a voluntary basis and awarded by seniority per classification per shift from the highest to the lowest provided the employee has the skills and ability to perform the work. If there are not enough volunteers to cover the overtime, the remaining overtime shall be mandatory and assigned to the employee in the classification by seniority from lowest to highest, provided the employee has skill and ability to perform the available work in all instances.
@@ -111,5 +107,4 @@ Section 8. Employees shall be paid weekly on Friday of each week. All employees 
 
 Section 9. Rest Periods: There shall be two (2) ten (10) minute rest periods during each shift. When employees are scheduled to work ten (10) hours, a ten (10) minute rest period shall be given at the end of their regular shift. It is agreed that the employees shall not leave the premises during rest periods. In the event any employee exceeds the ten (10) minutes as set forth herein on any rest period, said employee shall be subject to disciplinary action. In accordance with the California Industrial Welfare Commission Wage Orders, one (1) minute will be added at the beginning of each rest period and one (1) minute will be added at the end of each rest period. For all Distribution Center and UPS employees, two (2) minutes will be added at the beginning of each rest period and one (1) minute will be added at the end of each rest period.
 
--13- PAGE 14
-
+<!-- Page 14 -->

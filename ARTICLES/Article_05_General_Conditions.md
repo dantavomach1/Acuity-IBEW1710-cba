@@ -1,4 +1,4 @@
-﻿Page References: PAGE 3
+<!-- Page 3 -->
 
 ARTICLE V
 
@@ -12,5 +12,4 @@ Section 3. No Company shall directly or indirectly, or by any subterfuge, sublet
 
 Section 4. No Company or employee represented by the Union, or their agents, shall give or accept directly or indirectly any rebate of wages. Union members found guilty of such practices shall be disciplined by the Union.
 
-Section 5. For any and all language in this Agreement which refers to â€œmutual agreementâ€, such agreement shall be memorialized in writing. These agreements shall be reached between the HR Manager or Director of Operations and an authorized Union representative.
-
+Section 5. For any and all language in this Agreement which refers to "mutual agreement", such agreement shall be memorialized in writing. These agreements shall be reached between the HR Manager or Director of Operations and an authorized Union representative.

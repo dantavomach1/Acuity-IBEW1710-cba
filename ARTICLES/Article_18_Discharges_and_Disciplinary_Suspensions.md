@@ -1,4 +1,4 @@
-﻿Page References: PAGE 20, PAGE 21
+<!-- Page 20 -->
 
 ARTICLE XVIII
 
@@ -19,8 +19,7 @@ Section 2. No employee shall be discharged without being warned in writing excep
 
 The Company must issue a warning notice to the affected employee within five (5) employee working days of the infraction, or five (5) employee working days from date of true discovery. Passage of time between infraction and date of discovery will be considered when evaluating appropriate discipline. If the infraction is regarding a violation of the Attendance Program it shall be presented by the Company within fifteen (15) working days after the occurrence of the violation. If the warning notice includes a suspension, the suspension shall be served immediately unless the employee and the Company agree to serve the suspension at a later time. This time frame may be extended by mutual agreement in writing between the Company and the Union due to extenuating circumstances. Verbal warnings may not be issued to a group or groups of employees. Warning notices issued to employees shall be removed from an employee's record ten (10) months from date of issue, assuming the employee remains on active status. Periods of inactive status, as reflected on the official Company HR system, will extend time on record by a like amount. The Chief Steward will be given a copy of a warning notice on the same day as issued to the employee if the Steward is available to receive such documentation.
 
--20- PAGE 21
-
+<!-- Page 21 -->
 The Company will not engage in discussions with an employee that may lead to disciplinary action without giving the employee the opportunity to request Union representation.
 
 Section 3. Just cause for discharge or disciplinary suspension shall include, but not be limited to, failure on the part of employees to comply with established Company rules.
@@ -30,4 +29,3 @@ Section 4. In the event an employee shall be discharged or suspended and believe
 Section 5. Any employee that terminates or is terminated by a Company signatory to this Agreement, shall upon written request receive a written record of employment showing length of service, job classification and reason for termination.
 
 Section 6. All new employees shall be considered as probationary during their first one hundred and eighty (180) calendar days of employment and may be discharged for any reason during this period.
-

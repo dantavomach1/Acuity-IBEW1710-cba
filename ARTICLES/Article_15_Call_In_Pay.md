@@ -1,4 +1,4 @@
-﻿Page References: PAGE 16
+<!-- Page 16 -->
 
 ARTICLE XV
 
@@ -11,4 +11,3 @@ The Company's liability shall cease in cases of labor dispute, fire, loss of uti
 Section 2. Employees shall be deemed called to work unless definitely told or instructed otherwise by a member of Management including but not limited to a Supervisor, Distribution Center Manager or Human Resources Manager.
 
 At Management's discretion, the employees scheduled or notified to report to work may be assigned to other work to which they may be qualified in lieu of their being released. Should employees refuse such an assignment, they shall not receive the four (4) hours' reporting pay.
-

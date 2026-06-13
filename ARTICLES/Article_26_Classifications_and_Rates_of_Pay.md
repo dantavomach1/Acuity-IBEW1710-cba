@@ -1,10 +1,10 @@
-﻿Page References: PAGE 32, PAGE 33, PAGE 34
+<!-- Page 32 -->
 
 ARTICLE XXVI
 
 CLASSIFICATIONS AND RATES OF PAY
 
-Section 1. The Schedule of wage rates and job classifications in Appendix â€œAâ€ is attached hereto and made part of this Agreement.
+Section 1. The Schedule of wage rates and job classifications in Appendix "A" is attached hereto and made part of this Agreement.
 
 Section 2. A wage increase shall be applied to the hourly rate of pay of the employees covered by this Agreement working on the following classifications and shall be paid as follows:
 
@@ -24,13 +24,12 @@ Section 2. A wage increase shall be applied to the hourly rate of pay of the emp
 | General Laborer | $18.50 | $19.01 | $19.53 |
 | Logistics Coordinator | $26.00 | $26.72 | $27.45 |
 
-All new hires for the Distribution Attendant position will be hired at the Distribution Attendant entry level rate of one dollar and fifty cents ($1.50) per hour less than the current Distribution Attendant rate and must fully qualify as a Distribution Attendant by the time they complete probation. Once the probationary period of one hundred eighty (180) days has been completed the employee will be paid at the applicable Distribution Attendant rate of pay as per Appendix â€œAâ€.
+All new hires for the Distribution Attendant position will be hired at the Distribution Attendant entry level rate of one dollar and fifty cents ($1.50) per hour less than the current Distribution Attendant rate and must fully qualify as a Distribution Attendant by the time they complete probation. Once the probationary period of one hundred eighty (180) days has been completed the employee will be paid at the applicable Distribution Attendant rate of pay as per Appendix "A".
 
 All new hires for the Assembly Cell Operator will be hired at the Assembly Cell Operator entry level rate of one dollar ($1.00) per hour less than the current Assembly
 
--32- PAGE 33
-
-Cell Operator rate and must fully qualify as an Assembly Cell Operator by the time they complete probation. Once the probationary period of one hundred eighty (180) days has been completed the employee will be paid at the applicable Assembly Cell Operator rate of pay as per Appendix â€œAâ€.
+<!-- Page 33 -->
+Cell Operator rate and must fully qualify as an Assembly Cell Operator by the time they complete probation. Once the probationary period of one hundred eighty (180) days has been completed the employee will be paid at the applicable Assembly Cell Operator rate of pay as per Appendix "A".
 
 Section 3. Deferred Increases: All employees receiving wages higher than the rates reflected in the Appendix because of the deferred increase received under prior Agreements shall continue to receive such increases under all circumstances for the duration of this Agreement.
 
@@ -48,8 +47,7 @@ The Union may, within thirty (30) days of receiving the written description and 
 
 Section 8. It is the intent and purpose hereof to establish the minimum wage rates that shall be paid to any employee performing the functions of the various jobs as classified, but it is not intended to prohibit employees from temporarily performing the functions of jobs in classifications other than the one in which they are rated at their established wage rate.
 
--33- PAGE 34
-
+<!-- Page 34 -->
 Section 9. In the event an employee claims they have been improperly classified, a thorough investigation shall be made and the matter shall be handled as a grievance as provided for in the Agreement. In the event the employee's claim is upheld, the change in classification and rate of pay shall be retroactive to the date when the claim was filed.
 
 Section 10. Promotions and reclassifications from one grade to another grade, or from one classification to another classification, shall be made in accordance with the availability of work as per job classifications and descriptions referred to in Section 1 of this Article, and provided that the individual possesses the necessary ability and skill to perform such work as may be required of this classification.
@@ -63,4 +61,3 @@ No employee may be permanently assigned to a higher rated classification of work
 The purpose of this Section is to provide for temporary assignments. It is not intended that any Company shall, as a regular procedure, assign employees to higher rated classified jobs and pay lower classified rates, thus defeating the intended purpose of this Section which is a temporary assignment.
 
 The selection of the employee for the temporary work assignment shall be made in the same manner as permanently filling a vacancy.
-
