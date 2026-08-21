@@ -20,7 +20,7 @@
 
 > **Meeting requested — Dante C.**
 >
-> Roughly between July 1st - July 31st the Company sent Hector Cervantes home after 2 hours and deducted 6-8 bank hours because it rejected the tinted glasses w/ goggles he was wearing. On August 14th Friday, under materially similar circumstances, the company allowed him to complete his shift as a lumper and could not identify an established and issued policy prohibiting tinted prescription glasses. This inconsistent and unreasonable application violated Articles VI, XXV, and other applicable provisions. This grievance is timely based on Article X, sec 2, date of true discovery. Requested remedy: Restore all lost bank hours and correct all attendance records.
+> Roughly between July 1st - July 31st the Company sent Hector Cervantes home after 2 hours and deducted 6-8 bank hours because it rejected the tinted glasses w/ goggles he was wearing. On August 14th Friday, under materially similar circumstances, the company allowed him to complete his shift as a lumper and could not identify an established and issued policy prohibiting tinted prescription glasses. This inconsistent and unreasonable application violated Articles VI, XXI, and other applicable provisions. This grievance is timely based on Article X, sec 2, date of true discovery. Requested remedy: Restore all lost bank hours and correct all attendance records.
 
 The form was signed by steward Dante Chapman and marked received by the Company on August 15, 2026.
 
