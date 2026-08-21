@@ -19,4 +19,8 @@ Topics:
 - [Temporary employees](./ARTICLES/Article_29_Employment_of_Temporary_Employees.md)
 - [Classifications and rates of pay](./ARTICLES/Article_26_Classifications_and_Rates_of_Pay.md)
 
+Grievance records:
+
+- [Hector Cervantes — tinted-prescription-glasses grievance (August 2026)](./GRIEVANCES/2026-08-15_Hector_Cervantes_Tinted_Glasses.md)
+
 Additional agreement sections remain in [CONTRACT.md](./CONTRACT.md), including Kaizen Events, the signature sheet, and letters of agreement.
